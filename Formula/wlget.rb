@@ -1,8 +1,8 @@
 class Wlget < Formula
   desc "Read Wikilayer pages and account chat from the terminal"
   homepage "https://github.com/wikilayer/wlget"
-  url "https://github.com/wikilayer/wlget/archive/refs/tags/v0.12.2.tar.gz"
-  sha256 "7b62409b60a1db4da98e3647195936894b7644bf435d1e55fc9aaadb9a831f2d"
+  url "https://github.com/wikilayer/wlget/archive/refs/tags/v0.12.3.tar.gz"
+  sha256 "6ef47b5f6efba5e39f3cb8b6decda8653e8423146322ab6e75c0d7a24913d2c9"
   license "MIT"
 
   depends_on "go" => :build
