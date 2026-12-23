@@ -8,13 +8,13 @@ class Wikilayer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wikilayer/homebrew-tap/releases/download/v1.5.0/wikilayer_1.5.0_darwin_arm64.tar.gz"
-      sha256 "baedcbe131dec2252a62c75e08d4d5592c91bc3a733edb6a04fc760c62f502d5"
+      url "https://github.com/wikilayer/homebrew-tap/releases/download/v1.6.0/wikilayer_1.6.0_darwin_arm64.tar.gz"
+      sha256 "a6eb0bf10eee43c53ec03f4cd9c3e35d42b1fad5e72acecafa5c4a7fe1f9ff4b"
     end
 
     on_intel do
-      url "https://github.com/wikilayer/homebrew-tap/releases/download/v1.5.0/wikilayer_1.5.0_darwin_amd64.tar.gz"
-      sha256 "6f324826cb85a294f0016153803587d6bc234f749ace990b6361e08af5ede58d"
+      url "https://github.com/wikilayer/homebrew-tap/releases/download/v1.6.0/wikilayer_1.6.0_darwin_amd64.tar.gz"
+      sha256 "4eddbffafafbacc9b18dce5ac927bc97326206df06378824afc040a933ac608e"
     end
   end
 
